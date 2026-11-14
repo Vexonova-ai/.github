@@ -295,11 +295,8 @@ To be clear, these are directions and not announcements. We will move toward the
 
 | Channel | Link |
 |---|---|
-| GitHub | [github.com/AI-Builders-Iran](https://github.com/AI-Builders-Iran) |
-| LinkedIn | [AI Builders](https://www.linkedin.com/company/ai-builders-iran/) |
-| Telegram | [t.me/project_realtime](https://t.me/project_realtime) |
-| Email | [aibuildersiran@gmail.com](mailto:aibuildersiran@gmail.com) |
-| Website | [ai-builders-iran.github.io](https://ai-builders-iran.github.io/) |
+| GitHub | [github.com/AI-Builders-Iran](https://github.com/Vexonova-ai) |
+| LinkedIn | [AI Builders](https://www.linkedin.com/company/ai-vexonova-iran) |
 
 **License:** VEXONOVA has no single organization-wide license. Licensing is set per repository (see the project list above).
 
