@@ -7,7 +7,7 @@ We build industrial computer vision for workplace safety and circuit-board inspe
 **[Visit Official Website](https://vexonova-ai.github.io/vexonova.github.io/)** · [Explore Projects](#featured-projects) · [Meet the Team](#team--leadership)
 
 <a href="https://vexonova-ai.github.io/vexonova.github.io/">
-  <img src="https://raw.githubusercontent.com/Vexonova-ai/.github/main/profile/assets/vexonova-website-hero.webp" alt="Visit the VEXONOVA website. The homepage hero shows a robotic arm beside the headline Engineering intelligence." width="640">
+  <img src="https://raw.githubusercontent.com/Vexonova-ai/.github/main/profile/vexonova-website-hero.webp" alt="Visit the VEXONOVA website. The homepage hero shows a robotic arm beside the headline Engineering intelligence." width="640">
 </a>
 
 ## About VEXONOVA
